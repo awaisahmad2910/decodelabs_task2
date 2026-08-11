@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- REQUIREMENT: viewport meta tag -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amara Reyes — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="page">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Amara Reyes home">
+        <span class="dot" aria-hidden="true"></span> Awais&nbsp;Ahmad
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="nav-cta" href="#contact">Let's talk</a>
+
+      <!-- Mobile hamburger — opens native Popover, no JS -->
+      <button class="menu-btn" popovertarget="mobile-menu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" popover>
+      <ul class="mobile-menu-list">
+        <li><a href="#work" popovertarget="mobile-menu" popovertargetaction="hide">Work</a></li>
+        <li><a href="#skills" popovertarget="mobile-menu" popovertargetaction="hide">Skills</a></li>
+        <li><a href="#about" popovertarget="mobile-menu" popovertargetaction="hide">About</a></li>
+        <li><a href="#contact" popovertarget="mobile-menu" popovertargetaction="hide">Contact</a></li>
+      </ul>
+      <button class="mobile-menu-close" popovertarget="mobile-menu" popovertargetaction="hide">Close menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow">Frontend developer · DecodeLabs</span>
+        <h1>I build interfaces that <em>flow</em>, not break.</h1>
+        <p class="lede">Responsive layouts built mobile-first with CSS Grid, Flexbox, and fluid type — so the same page feels right on a phone, a tablet, and a 27" monitor.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">View projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <svg class="wave" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0E3B52" d="M0,60 C240,110 480,10 720,40 C960,70 1200,20 1440,55 L1440,110 L0,110 Z"></path>
+    </svg>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills" id="skills">
+      <div class="section-inner">
+        <div class="section-head">
+          <span class="eyebrow">Toolkit</span>
+          <h2>What I reach for on a responsive build</h2>
+          <p>Every project follows the same mobile-first checklist before a single pixel gets shipped.</p>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-card"><span class="pct">01</span><span>Mobile-first CSS &amp; media queries</span></div>
+          <div class="skill-card"><span class="pct">02</span><span>CSS Grid for page structure</span></div>
+          <div class="skill-card"><span class="pct">03</span><span>Flexbox for components</span></div>
+          <div class="skill-card"><span class="pct">04</span><span>Fluid type with clamp()</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="work">
+      <div class="section-inner">
+        <div class="section-head">
+          <span class="eyebrow">Selected work</span>
+          <h2>Recent responsive builds</h2>
+          <p>A few pieces from the DecodeLabs training track, each stress-tested from 320px up to widescreen.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb" aria-hidden="true">01</div>
+            <div class="project-body">
+              <h3>Fluid Landing Page</h3>
+              <p>A marketing page using clamp()-driven type and a Grid-based hero that reflows at every breakpoint.</p>
+              <div class="tag-row"><span class="tag">CSS Grid</span><span class="tag">clamp()</span></div>
+              <a class="project-link" href="#">View case study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" aria-hidden="true">02</div>
+            <div class="project-body">
+              <h3>Popover Navigation</h3>
+              <p>A no-JS hamburger menu built entirely on the native Popover API, accessible by keyboard and screen reader.</p>
+              <div class="tag-row"><span class="tag">Popover API</span><span class="tag">A11y</span></div>
+              <a class="project-link" href="#">View case study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" aria-hidden="true">03</div>
+            <div class="project-body">
+              <h3>Card Dashboard</h3>
+              <p>An auto-fit Grid of cards with Flexbox-aligned internals, holding its layout from a 320px phone to a 4K display.</p>
+              <div class="tag-row"><span class="tag">Flexbox</span><span class="tag">auto-fit</span></div>
+              <a class="project-link" href="#">View case study →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site" id="contact">
+    <div class="footer-inner">
+      <div class="footer-cta">
+        <h2>Let's build something that fits every screen.</h2>
+        <p>Open to internship collaborations and frontend contract work.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:hello@amarareyes.dev">✉ hello@awaisahmad2910@gmail.com</a>
+        <a href="#top">↑ Back to top</a>
+      </div>
+    </div>
+    <div class="footer-inner footer-bottom">
+      <span>© 2026 Amara Reyes</span>
+      <span>Built mobile-first for DecodeLabs Project 2</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
